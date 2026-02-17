@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parthiban | Web Developer Portfolio</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-dark text-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase" href="#hero">Parthiban S</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="d-flex align-items-center vh-100 position-relative overflow-hidden">
+        <div class="container text-center position-relative z-1">
+            <div class="profile-img-container mb-4 mx-auto">
+                <!-- Placeholder for user image -->
+                <img src="assets/images/parthiban photo.jpg" alt="Parthiban S"
+                    class="profile-img img-fluid rounded-circle border border-4 border-primary shadow-lg" width="120"
+                    height="100">
+            </div>
+            <h5 class="text-primary fw-bold text-uppercase mb-2">Hello, I'm</h5>
+            <h1 class="display-3 fw-bold mb-3">Parthiban S</h1>
+            <h2 class="h3 fw-light mb-4">I am a <span class="text-primary fw-bold" id="typing-text">Full Stack
+                    Developer</span></h2>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-5">View Work</a>
+                <a href="#contact" class="btn btn-outline-light btn-lg rounded-pill px-5">Contact Me</a>
+            </div>
+        </div>
+        <!-- Decorative Background Elements -->
+        <div class="hero-bg-circle circle-1"></div>
+        <div class="hero-bg-circle circle-2"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="assets/images/confident.jpg" alt="About Me"
+                        class="img-fluid rounded-4 shadow-lg">
+                </div>
+                <div class="col-md-6">
+                    <h6 class="text-primary text-uppercase fw-bold ls-2">About Me</h6>
+                    <h2 class="fw-bold mb-4">Motivated & Detail-Oriented Fresher</h2>
+                    <p class="lead text-secondary">Seeking an entry-level developer role to apply my skills in building
+                        scalable web applications.</p>
+                    <p class="text-secondary mb-4">
+                        I am Parthiban S, a Quick learner and efficient Full Stack Developer with hands-on training in
+                        frontend and backend technologies.
+                        I recently graduated with a B.E. in Aeronautical Engineering but found my true passion in
+                        coding.
+                        I have strong skills in Python, Django, JavaScript, and Database management.
+                    </p>
+                    <div class="row mb-4">
+                        <div class="col-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-chevron-right text-primary me-2"></i>
+                                    <strong>Degree:</strong> B.E (Aero)</li>
+                                <li class="mb-2"><i class="fas fa-chevron-right text-primary me-2"></i>
+                                    <strong>City:</strong> Cuddalore, India</li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-chevron-right text-primary me-2"></i>
+                                    <strong>Phone:</strong> +91 9789211490</li>
+                                <li class="mb-2"><i class="fas fa-chevron-right text-primary me-2"></i>
+                                    <strong>Email:</strong> parthiban2000ktm@gmail.com</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <a href="resume.html" target="_blank" class="btn btn-primary rounded-pill px-4">View Resume</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-5 bg-dark-subtle">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-primary text-uppercase fw-bold ls-2">My Skills</h6>
+                <h2 class="fw-bold">Technical Expertise</h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Frontend -->
+                <div class="col-lg-6">
+                    <h4 class="mb-4 text-light border-start border-4 border-primary ps-3">Frontend</h4>
+
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span><i class="fab fa-html5 text-danger me-2"></i>HTML5 / CSS3</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="HTML5" aria-valuenow="95" aria-valuemin="0"
+                            aria-valuemax="100">
+                            <div class="progress-bar bg-primary" style="width: 95%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span><i class="fab fa-bootstrap text-primary me-2"></i>Bootstrap</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="Bootstrap" aria-valuenow="90"
+                            aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar bg-primary" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span><i class="fab fa-js text-warning me-2"></i>JavaScript</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="JS" aria-valuenow="80" aria-valuemin="0"
+                            aria-valuemax="100">
+                            <div class="progress-bar bg-primary" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="col-lg-6">
+                    <h4 class="mb-4 text-light border-start border-4 border-primary ps-3">Backend & DB</h4>
+
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span><i class="fab fa-python text-info me-2"></i>Python / Django</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="Python" aria-valuenow="85"
+                            aria-valuemin="0" aria-valuemax="100">
+                            <div class="progress-bar bg-primary" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span><i class="fab fa-php text-primary me-2"></i>PHP</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="PHP" aria-valuenow="75" aria-valuemin="0"
+                            aria-valuemax="100">
+                            <div class="progress-bar bg-primary" style="width: 75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-1">
+                            <span><i class="fas fa-database text-secondary me-2"></i>MySQL / MongoDB</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress" role="progressbar" aria-label="DB" aria-valuenow="80" aria-valuemin="0"
+                            aria-valuemax="100">
+                            <div class="progress-bar bg-primary" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="row mt-4 text-center">
+                <div class="col-12">
+                    <h5 class="text-light mb-3">Soft Skills</h5>
+                    <div class="d-flex flex-wrap justify-content-center gap-2">
+                        <span class="badge rounded-pill bg-dark border border-secondary p-2 px-3">Quick Learner</span>
+                        <span class="badge rounded-pill bg-dark border border-secondary p-2 px-3">Teamwork</span>
+                        <span class="badge rounded-pill bg-dark border border-secondary p-2 px-3">Time Management</span>
+                        <span class="badge rounded-pill bg-dark border border-secondary p-2 px-3">Communication</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Education Section (Replacing generic resume card with detailed timeline) -->
+    <section id="resume" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-primary text-uppercase fw-bold ls-2">My Journey</h6>
+                <h2 class="fw-bold">Education & Certification</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!-- Education Item 1 -->
+                    <div class="card bg-dark-subtle border-0 shadow rounded-4 p-4 mb-3">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="fw-bold mb-1">Bachelor of Engineering (Aeronautical)</h5>
+                                <p class="text-secondary mb-0">Thiruvalluvar College of Engineering and Technology</p>
+                            </div>
+                            <div class="text-end">
+                                <span class="badge bg-primary text-black">2020 - 2024</span>
+                                <p class="small text-light mt-1 mb-0">CGPA: 8.92</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 2 -->
+                    <div class="card bg-dark-subtle border-0 shadow rounded-4 p-4 mb-3">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="fw-bold mb-1">Higher Secondary Certificate (HSC)</h5>
+                                <p class="text-secondary mb-0">St. Joseph Higher Secondary School</p>
+                            </div>
+                            <div class="text-end">
+                                <span class="badge bg-secondary">2017 - 2019</span>
+                                <p class="small text-light mt-1 mb-0">60%</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 3 -->
+                    <div class="card bg-dark-subtle border-0 shadow rounded-4 p-4 mb-3">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="fw-bold mb-1">Matriculation Certificate (SSLC)</h5>
+                                <p class="text-secondary mb-0">Life Help Matriculation School</p>
+                            </div>
+                            <div class="text-end">
+                                <span class="badge bg-secondary">2016 - 2017</span>
+                                <p class="small text-light mt-1 mb-0">86%</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certification -->
+                    <div
+                        class="card bg-dark-subtle border-0 shadow rounded-4 p-4 mb-3 border-start border-4 border-primary">
+                        <div class="d-flex align-items-center">
+                            <div class="me-3">
+                                <i class="fas fa-certificate fa-2x text-primary"></i>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">Full Stack Developer (Python)</h5>
+                                <p class="text-secondary mb-0">Trinity Academy</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <a href="resume.html" target="_blank" class="btn btn-primary rounded-pill px-5">
+                            <i class="fas fa-file-alt me-2"></i>View Full Resume
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5 bg-dark-subtle">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-primary text-uppercase fw-bold ls-2">Portfolio</h6>
+                <h2 class="fw-bold">Recent Projects</h2>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Project 1: Business Website -->
+                <div class="col-md-6 col-lg-5">
+                    <div class="card project-card border-0 rounded-4 overflow-hidden h-100 bg-dark shadow">
+                        <div class="project-img-wrapper position-relative">
+                            <!-- Using generic project image for now -->
+                            <img src="assets/images/meeting1 (3).jpg" class="card-img-top" alt="Business Website">
+                            <div class="project-overlay d-flex justify-content-center align-items-center gap-3">
+                                <a href="http://localhost/academy/ruby-planetoid/" class="btn btn-light rounded-circle btn-sm p-3"><i
+                                        class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <h5 class="card-title fw-bold">Business Website</h5>
+                            <p class="card-text text-secondary small">
+                                Designed and developed a fully responsive business website using HTML5, CSS3,
+                                JavaScript, and Bootstrap.
+                                Built seven core pages including Home, About, Services, and Contact.
+                            </p>
+                            <div class="d-flex gap-2 mb-3 flex-wrap">
+                                <span class="badge bg-primary bg-opacity-10 text-secondary">HTML5</span>
+                                <span class="badge bg-primary bg-opacity-10 text-secondary">Bootstrap</span>
+                                <span class="badge bg-primary bg-opacity-10 text-secondary">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Project 2: Python CRUD Application -->
+            <div class="col-md-6 col-lg-5">
+                <div class="card project-card border-0 rounded-4 overflow-hidden h-100 bg-dark shadow">
+                    <div class="project-img-wrapper position-relative">
+                        <img src="assets/images/python.png" class="card-img-top" alt="Python CRUD Application">
+                        <div class="project-overlay d-flex justify-content-center align-items-center gap-3">
+                            <a href="http://127.0.0.1:8000/instagram/formpage/" class="btn btn-light rounded-circle btn-sm p-3">
+                                <i class="fas fa-link"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="card-body p-4">
+                        <h5 class="card-title fw-bold">Python CRUD Application</h5>
+                        <p class="card-text text-secondary small">
+                            Designed and developed a responsive CRUD web application using Python with the django framework, and MySQL,
+                            implementing Create, Read, Update, and Delete operations.
+                        </p>
+
+                        <div class="d-flex gap-2 mb-3 flex-wrap">
+                            <span class="badge bg-primary bg-opacity-10 text-secondary">Python</span>
+                            <span class="badge bg-primary bg-opacity-10 text-secondary">MySQL</span>
+                            <span class="badge bg-primary bg-opacity-10 text-secondary">CRUD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Python CRUD with MongoDB -->
+            <div class="col-md-6 col-lg-5">
+                <div class="card project-card border-0 rounded-4 overflow-hidden h-100 bg-dark shadow">
+                    <div class="project-img-wrapper position-relative">
+                        <img src="assets/images/php.jpeg" class="card-img-top" alt="Python CRUD with MongoDB">
+                        <div class="project-overlay d-flex justify-content-center align-items-center gap-3">
+                            <a href="#" class="btn btn-light rounded-circle btn-sm p-3">
+                                <i class="fas fa-link"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="card-body p-4">
+                        <h5 class="card-title fw-bold">Python CRUD with Mysql</h5>
+                        <p class="card-text text-secondary small">
+                            Developed a responsive CRUD application using PHP and Mysql,
+                            performing Create, Read, Update, and Delete operations seamlessly.
+                        </p>
+
+                        <div class="d-flex gap-2 mb-3 flex-wrap">
+                            <span class="badge bg-primary bg-opacity-10 text-secondary">PHP</span>
+                            <span class="badge bg-primary bg-opacity-10 text-secondary">MYSQL</span>
+                            <span class="badge bg-primary bg-opacity-10 text-secondary">CRUD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h6 class="text-primary text-uppercase fw-bold ls-2">Get In Touch</h6>
+                <h2 class="fw-bold">Contact Me</h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card bg-dark border-0 shadow-lg rounded-4 p-4 p-md-5">
+                        <div class="row g-4 mb-5">
+                            <div class="col-md-4 text-center">
+                                <div class="btn btn-outline-primary rounded-circle p-3 mb-3 no-hover">
+                                    <i class="fas fa-envelope fa-2x"></i>
+                                </div>
+                                <h6 class="fw-bold">Email</h6>
+                                <p class="text-secondary small">parthiban2000ktm@gmail.com</p>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <div class="btn btn-outline-primary rounded-circle p-3 mb-3 no-hover">
+                                    <i class="fas fa-phone fa-2x"></i>
+                                </div>
+                                <h6 class="fw-bold">Phone</h6>
+                                <p class="text-secondary small">+91 9789211490</p>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <div class="btn btn-outline-primary rounded-circle p-3 mb-3 no-hover">
+                                    <i class="fas fa-map-marker-alt fa-2x"></i>
+                                </div>
+                                <h6 class="fw-bold">Location</h6>
+                                <p class="text-secondary small">Cuddalore, India</p>
+                            </div>
+                        </div>
+
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text"
+                                        class="form-control form-control-lg bg-dark-subtle border-0 text-light"
+                                        placeholder="Your Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email"
+                                        class="form-control form-control-lg bg-dark-subtle border-0 text-light"
+                                        placeholder="Your Email" required>
+                                </div>
+                                <div class="col-12">
+                                    <input type="text"
+                                        class="form-control form-control-lg bg-dark-subtle border-0 text-light"
+                                        placeholder="Subject">
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control form-control-lg bg-dark-subtle border-0 text-light"
+                                        rows="5" placeholder="Message"></textarea>
+                                </div>
+                                <div class="col-12 text-center mt-4">
+                                    <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5 w-100">Send
+                                        Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-4 text-center border-top border-secondary border-opacity-25">
+        <div class="container">
+            <div class="mb-3">
+                <a href="https://www.linkedin.com/in/parthiban-s-441825384" target="_blank"
+                    class="btn btn-outline-secondary rounded-circle btn-sm mx-1"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:parthiban2000ktm@gmail.com"
+                    class="btn btn-outline-secondary rounded-circle btn-sm mx-1"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="mb-0 text-secondary small">&copy; <span id="year"></span> Parthiban S. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
